@@ -1,0 +1,26 @@
+# Node.js dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# Logs
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# PostgreSQL data directories used by local bind mounts
+pgdata/
+postgres-data/
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
