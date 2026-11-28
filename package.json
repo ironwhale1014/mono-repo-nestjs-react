@@ -1,0 +1,16 @@
+{
+  "name": "mono-repo-nestjs-react",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "dev": "concurrently -k -n react,nest \"pnpm dev:react\" \"pnpm dev:nest\"",
+    "dev:react": "pnpm --filter ./react dev",
+    "dev:nest": "pnpm --filter ./nestjs start:dev",
+    "build": "pnpm build:react && pnpm build:nest",
+    "build:react": "pnpm --filter ./react build",
+    "build:nest": "pnpm --filter ./nestjs build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
